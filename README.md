@@ -1,55 +1,41 @@
-<div align="center">
+# Hi there, I'm Vishnu .M.A 👋
 
-# Hi, I'm Vishnu 👋
+### ⚡ Hardware Tinkerer | 🌐 Full-Stack Developer | 🎬 Technical Creator
 
-BSc Chemistry student exploring the world of code — currently deep into **AI/ML**, web development, and embedded systems.
+I am a multi-disciplinary developer focused on bridging the gap between cloud infrastructure and the physical world. I build custom IoT hardware, deploy scalable web applications, and automate complex digital environments. 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vishnuma--coder.github.io-2ea44f?style=flat-square)](https://vishnuma-coder.github.io/)
-[![Email](https://img.shields.io/badge/Email-vishnumalen5%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vishnumalen5@gmail.com)
-
-</div>
+Rather than keeping everything in one messy drawer, I have split my work into dedicated technical studios. Choose your path below:
 
 ---
 
-### About Me
+## 🗺️ Explore My Ecosystem
 
-- 🎓 Studying **Chemistry (BSc)**, but spending most of my free time learning **AI**
-- 💻 Comfortable with **Python**, **HTML**, and **C++**
-- 🔌 Currently tinkering with **microcontrollers** — ESP32, I2C displays, DHT temperature & humidity sensors
-- 🌐 Built and shipped 2 web projects (below) — one of which is a **live lead-generation tool for a solar company**, with email notifications for both customer and business
-- 🚀 Open to opportunities — including selling/handing off the solar estimator project to the right buyer
-
----
-
-### Featured Projects
-
-**☀️ Solar Estimate & Lead Generator**
-A live website where users get an instant solar savings estimate. On submission, both the user and the company automatically receive a lead email for follow-up. Fully functional, currently unused — open to selling or licensing this.
-
-**🌐 Personal Portfolio**
-My personal site showcasing my projects and journey — [vishnuma-coder.github.io](https://vishnuma-coder.github.io/)
+| Studio / Organization | Focus Area | What's Inside |
+| :--- | :--- | :--- |
+| 🛠️ **[Vishnu Hardware Labs](https://github.com/Vishnu-Hardware-Labs)** | **Microcontrollers & IoT** | ESP32/ESP32-S3 C++ code, I2S digital audio pipelines, Bluetooth (A2DP) speakers, and custom hardware UI dashboards. |
+| 🌐 **[Vishnu Web Studio](https://github.com/Vishnu-Web-Studio)** | **Front-End & Cloud** | TypeScript projects, cloud-integrated web apps, Firebase (Firestore) databases, and Vercel deployments. |
+| 🧪 **[Vishnu Science](https://github.com/Vishnu-Science)** | **Academic & Data** | Digital chemistry notebooks, reaction formulas, and structured markdown repositories for scientific data. |
+| 🚀 **[Vishnu Skunkworks](https://github.com/Vishnu-Skunkworks)** | **Automation & Media** | High-efficiency Minecraft farm schematics (`.litematic`), DaVinci Resolve cinematic workflow scripts, and WIP experiments. |
 
 ---
 
-### Tech Stack
+## 💻 Core Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+**Languages:** `C++` `TypeScript` `JavaScript` `HTML/CSS`
 
----
+**Hardware & Microcontrollers:** `ESP32` `ESP32-S3` `I2S Audio (MAX98357A / INMP441)` `Arduino Framework`
 
-### GitHub Stats
+**Cloud & Web Deployment:** `Firebase (Firestore)` `Vercel` `React Native` `Node.js`
 
-<img src="https://github-readme-stats.vercel.app/api?username=vishnuma-coder&show_icons=true&theme=default&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnuma-coder&layout=compact&hide_border=true&theme=default" width="40%" />
+**Creative & Automation:**
+`DaVinci Resolve` `Litematica` 
 
 ---
 
-<div align="center">
+## 🔭 Currently Working On
+* 🔊 Writing beat-syncing audio visualizers for custom ESP32 Bluetooth speakers.
+* 🖥️ Prototyping UI dashboards for the new ESP32-S3 microcontroller screens.
+* ☁️ Optimizing database CRUD operations for a cloud-integrated health tracking app.
 
-📫 Reach me at **vishnumalen5@gmail.com** &nbsp;|&nbsp; 🌐 **[vishnuma-coder.github.io](https://vishnuma-coder.github.io/)**
-
-</div>
+---
+💡 *"Code is just logic until you connect it to the physical world."*
